@@ -1,5 +1,5 @@
 # 👋 Welcome!
-Hi! I'm **Murilo M Grosso**, a **master's student in Computer Science** at **University of Campinas (Unicamp)** 🎓 
+Hi! I'm **Murilo M Grosso**, a **master's student in Computer Science** at **Unicamp** 🎓 
 
 <div>
   <a href="https://www.linkedin.com/in/murilomgrosso/">
